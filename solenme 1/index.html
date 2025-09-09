@@ -1,0 +1,54 @@
+<!DOCTYPE html>  
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONSUMO PIZZA EN CHILE</title>
+    <style> 
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        svg {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .etiqueta {
+            width: 150px;
+            height: 70px;
+            background-color: #ffcc00;
+            border: solid 1px #ffffff;
+            position: absolute;
+            pointer-events: none;
+            padding: 10px;
+            box-sizing: border-box;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+            display: none;
+        }
+        
+        .chart path {
+            stroke: #fff;
+            stroke-width: 1px;
+            transition: transform 0.2s ease-in-out;
+        }
+        .chart path:hover {
+           opacity:0.3;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Consumo de Pizza Per Cápita en Chile por Región</h1>
+    <svg width="1000" height="600">
+        <g class="chart"></g>
+    </svg>
+    <div class="etiqueta"></div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
